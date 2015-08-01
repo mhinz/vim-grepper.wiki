@@ -88,7 +88,7 @@ That's it. These are all the options for controlling the actual behaviour of `vi
 
 ### Adding a new grep tool
 
-Adding a new tool is quite easy. Let's take a hypothetical tool called "finder". "finder foo ." recursively searches all files beginning from the current directory. Its output looks like this:
+Adding a new tool is quite easy. Let's take a hypothetical tool called "finder". `finder foo .` recursively searches all files beginning from the current directory. Its output looks like this:
 ```
 foo.prog:102:5 -> def foo:
 dir/main.prog:234:22 -> if night == dark and foo("bar") == 'quux'
