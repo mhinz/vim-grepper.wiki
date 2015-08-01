@@ -45,7 +45,15 @@ When the grep tool finished running, the results will be put into the quickfix l
 
 If you hit `<leader>g` in visual mode, the search term will be populated with the current visual selection. Try it!
 
-TIP: The search prompt supports basic file completion for relative and absolute paths via `<tab>`.
+The search prompt supports basic file completion for relative and absolute paths via `<tab>`.
+
+You can also browse the input history by using `<up>` and `<down>`. Personally I have mapped these to more comfortable mappings, though:
+```vim
+cnoremap <c-n> <down>
+cnoremap <c-p> <up>
+```
+
+If you want to change a prior search term, it's probably easier to open the input history in the so-called cmdwin via `<c-f>`. You'll see the whole history and will be able to edit a term with everything Vim has at its disposal. Then just hit `<cr>` for using the current line as the new search term and closing the cmdwin.
 
 Well done!
 
@@ -110,6 +118,9 @@ Read `:h 'grepprg'` and especially `:h 'grepformat'` for more information.
 
 Here's the configuration I use:
 ```vim
+cnoremap <c-n> <down>
+cnoremap <c-p> <up>
+
 nmap <leader>g <plug>(Grepper)
 xmap <leader>g <plug>(Grepper)
 cmap <leader>g <plug>(GrepperNext)
