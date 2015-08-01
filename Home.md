@@ -39,7 +39,7 @@ But what if you're not in a git repo? Just also mapped `<plug>(GrepperNext)` to 
 
 After you entered your search term, hit `<cr>` to start the search.
 
-__NOTE__: Opposed to Neovim, you won't be able to do anything in Vim while the grep tool is running, because Vim is inherently single-threaded.
+__NOTE__: Opposed to Neovim, you won't be able to do anything in Vim while the grep tool is running, because Vim is inherently single-threaded and fully synchronous.
 
 When the grep tool finished running, the results will be put into the quickfix list. By default the quickfix window opens automatically and the cursor jumps to that window. If you don't like this, I'll explain how to change that behaviour later. Play around with `:cnext`, `:cprevious`, `:cclose`, `:copen` and so on to navigate the quickfix list. (For learning all about quickfix navigation, read `:h quickfix`.)
 
