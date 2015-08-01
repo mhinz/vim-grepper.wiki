@@ -55,6 +55,11 @@ cnoremap <c-p> <up>
 
 If you want to change a prior search term, it's probably easier to open the input history in the so-called cmdwin via `<c-f>`. You'll see the whole history and will be able to edit a term with everything Vim has at its disposal. Then just hit `<cr>` for using the current line as the new search term and closing the cmdwin.
 
+When the search has finished and the quickfix list is populated, a user event is triggered. You can hook into it like this:
+```vim
+autocmd User Grepper unsilent echomsg 'Grep program finished!'
+```
+
 Well done!
 
 ### The operator
