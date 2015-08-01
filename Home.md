@@ -78,5 +78,26 @@ Other people might want to jump to the first entry in the list automatically:
 ```vim
 let g:grepper.do_jump = 1
 ```
+Although this plugin supports quick a few grep tools, you might don't want to use all of them. Or you don't want `git grep` to be the default one when starting a new search:
+```vim
+let g:grepper.programs = ['ag', 'git', 'grep']
+```
+`<plug>(GrepperNext)` will switch only between these listed tools, with the first element, `ag`, being the default tool now.
 
 That's it. These are all the options for controlling the actual behaviour of `vim-grepper`. Now let's see how to extend it..
+
+### Adding a new grep tool
+
+Adding a new tool is quite easy. Let's take a hypothetical tool called "finder". "finder foo ." recursively searches all files beginning from the current directory. Its output looks like this:
+```
+foo.prog:102:5 -> def foo:
+dir/main.prog:234:22 -> if night == dark and foo("bar") == 'quux'
+```
+Then we would add it like this:
+```vim
+let g:grepper.programs = ['finder', 'git', grep']
+let g:grepper.finder   = { 'grepprg': 'finder $* .', 'grepformat': '%f:%l:%c -> %m' }
+```
+The `$*` would be replaced by the entered search term and is only needed if certain things, a directory in this case, is needed after the search term. If the directory wasn't necessary, just `'grepprg': 'finder'` would have been fine.
+
+Read `:h 'grepprg'` and especially `:h 'grepformat'` for more information.
