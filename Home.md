@@ -49,9 +49,34 @@ Well done!
 
 Vim has this incredibly cool feature called "text objects". Before going any further, please read `:h text-objects`, if you haven't done so far. It will change your Vim life.
 
-For selecting text objects, you need an operator and a motion. Default operators you should know are `c` for "changing" or `d` for deleting etc. Motions define the scope of the operator. E.g. `iw` basically means "select word under prompt" or `i"` means "select everything between double quotes on this line". Thus `diw` deletes the current word and `ci"` removes everything between parentheses and puts you into insert mode.
+For selecting text objects, you need an operator and a motion. Default operators you should know are `c` for "changing" or `d` for "deleting" etc. Motions define the scope of the operator. E.g. `iw` basically means "select word under prompt" or `i"` means "select everything between double quotes on this line". Thus `diw` deletes the current word and `ci"` removes everything between parentheses and puts you into insert mode.
 
 `vim-grepper` also defines an operator that we mapped as `<plug>(GrepperMotion)` to `gs`. And yes, it should have been called `<plug>(GrepperOperator)` instead, but that's another story.. Anyway, try it out!
 `gsiw` will open the search prompt and populate the search term with the current word.
 
 This is nice when you're browsing a codebase and want to lookup all occurences of a certain error message or so. Motions are powerful, be creative!
+
+### More configuration
+
+All configuration happens through a global dictionary called.. wait for it.. "grepper", so let's define it to be an empty dictionary first:
+
+```vim
+let g:grepper = {}
+```
+Now, some people prefer location lists over the more specific quickfix list. You only have one quickfix list, but you can have one location list per window. Otherwise they "feel" the same, but use slightly different commands for navigation. See `:h location-list`.
+
+If you want `vim-grepper` to use a location list, add this line:
+```vim
+let g:grepper.use_quickfix = 0
+```
+Then some people prefer window not to open automatically and the cursor switching to it. Disable both via:
+```vim
+let g:grepper.do_open   = 0
+let g:grepper.do_switch = 0
+```
+Other people might want to jump to the first entry in the list automatically:
+```vim
+let g:grepper.do_jump = 1
+```
+
+That's it. These are all the options for controlling the actual behaviour of `vim-grepper`. Now let's see how to extend it..
