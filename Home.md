@@ -1,5 +1,7 @@
 # How to win at grep - with vim-grepper
 
+![vim-grepper](https://github.com/mhinz/vim-grepper/blob/master/grepper.gif)
+
 ### Installation
 
 Use [your favourite Vim plugin manager](https://github.com/junegunn/vim-plug) to install `vim-grepper`:
@@ -42,6 +44,8 @@ __NOTE__: Opposed to Neovim, you won't be able to do anything in Vim while the g
 When the grep tool finished running, the results will be put into the quickfix list. By default the quickfix window opens automatically and the cursor jumps to that window. If you don't like this, I'll explain how to change that behaviour later. Play around with `:cnext`, `:cprevious`, `:cclose`, `:copen` and so on to navigate the quickfix list. (For learning all about quickfix navigation, read `:h quickfix`.)
 
 If you hit `<leader>g` in visual mode, the search term will be populated with the current visual selection. Try it!
+
+TIP: The search prompt supports basic file completion for relative and absolute paths via `<tab>`.
 
 Well done!
 
