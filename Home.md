@@ -101,3 +101,9 @@ let g:grepper.finder   = { 'grepprg': 'finder $* .', 'grepformat': '%f:%l:%c -> 
 The `$*` would be replaced by the entered search term and is only needed if certain things, a directory in this case, is needed after the search term. If the directory wasn't necessary, just `'grepprg': 'finder'` would have been fine.
 
 Read `:h 'grepprg'` and especially `:h 'grepformat'` for more information.
+
+### Final words
+
+I hope you enjoy the plugin! If you need help, have suggestions, or found a bug, don't hesitate to create an [issue](https://github.com/mhinz/vim-grepper/issues).
+
+Thanks!
