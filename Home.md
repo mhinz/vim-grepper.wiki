@@ -102,6 +102,24 @@ The `$*` would be replaced by the entered search term and is only needed if cert
 
 Read `:h 'grepprg'` and especially `:h 'grepformat'` for more information.
 
+### Example configuration
+
+Here's the configuration I use:
+```vim
+nmap <leader>g <plug>(Grepper)
+xmap <leader>g <plug>(Grepper)
+cmap <leader>g <plug>(GrepperNext)
+nmap gs        <plug>(GrepperMotion)
+xmap gs        <plug>(GrepperMotion)
+
+let g:grepper              = {}
+let g:grepper.programs     = ['git', 'ag', 'grep']
+let g:grepper.use_quickfix = 1
+let g:grepper.do_open      = 1
+let g:grepper.do_switch    = 1
+let g:grepper.do_jump      = 0
+```
+
 ### Final words
 
 I hope you enjoy the plugin! If you need help, have suggestions, or found a bug, don't hesitate to create an [issue](https://github.com/mhinz/vim-grepper/issues).
