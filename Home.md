@@ -31,7 +31,7 @@ If you don't understand these mappings, no worries, I'll guide you through it. T
 
 ### First steps
 
-We mapped `<plug>(Grepper)` to `<leader>g>` for normal and visual mode, so let's try it!
+We mapped `<plug>(Grepper)` to `<leader>g` for normal and visual mode, so let's try it!
 
 Just hitting `<leader>g` will bring up the search prompt. The prompt itself will be set to the current grep tool, by default this is `git grep -n` (if `git` is installed, that is).
 
