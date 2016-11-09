@@ -6,6 +6,8 @@ To achieve this, `:Grepper` understands quite a range of flags. Type `:Grepper -
 
 Binary flags can also be toggled off by prefixing them with "no", e.g. `-jump` and `-nojump`.
 
+--
+
 - **-[no]highlight**: Highlight matches. This works for words and simple regular expressions à la `.*`, `.+`, `\<` and the like, but most probably breaks for more complex ones. Use `:nohlsearch` to reset highlights. _(-nohighlight is the default_)
 
 - **-[no]jump**: Jump to the first match in the quickfix window. _(-nojump is the default)_
@@ -25,6 +27,8 @@ Binary flags can also be toggled off by prefixing them with "no", e.g. `-jump` a
 - **-query**: Specify the query directly on the command line without using the prompt. This has the advantage of using the built-in file completion via <kbd>Tab</kbd>.
 
 - **-grepprg**: Specify exactly what command is to be used. Read `:h grepper-add-tool`!
+
+--
 
 All the convenience commands are defined like this:
 
