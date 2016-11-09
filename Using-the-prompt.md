@@ -1,5 +1,3 @@
-## Using the prompt
-
 Use `:Grepper` to fire up a prompt.
 
 - <kbd>CR</kbd>: Start searching using the current query.
