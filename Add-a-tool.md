@@ -11,6 +11,14 @@ let g:grepper = {
     \ }}
 ```
 
+### tools
+
+These are the tools that you can choose between. The order matters. The first element is the default tool and will be used if no tool was specified.
+
+Defaults to: `['ag', 'ack', 'grep', 'findstr', 'rg', 'pt', 'git']`
+
+_Because of a name clash, some systems use "ack-grep" instead of "ack". If you include "ack" here, "ack-grep" will be found, too._
+
 ### grepprg
 
 The tool has be executable, but it doesn't have to be in $PATH. This works just as well:
