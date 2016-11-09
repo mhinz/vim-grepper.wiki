@@ -11,3 +11,5 @@ Use `:Grepper` to fire up a prompt.
 
   After remapping, <kbd>Tab</kbd> does a simple file completion instead.
 - <kbd>Ctrl</kbd>+<kbd>f</kbd>: Open the command-line window. This is a Vim feature. See `:h cmdline-window`. It gives you a list of recent searches, putting you on an empty line. Use <kbd>Ctrl</kbd>+<kbd>c</kbd> to quit the cmdline window or navigate to another line and use <kbd>CR</kbd> to use it as query in the prompt.
+
+Also see `:h grepper-mappings`.
