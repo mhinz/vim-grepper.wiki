@@ -1,3 +1,3 @@
 ## vim-grepper wiki
 
-- [Using the prompt](#using-the-prompt)
+- [Using the prompt](using-the-prompt)
