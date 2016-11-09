@@ -11,7 +11,7 @@ let g:grepper = {
     \ }}
 ```
 
-#### grepprg
+### grepprg
 
 The tool has be executable, but it doesn't have to be in $PATH. This works just as well:
 
@@ -37,16 +37,16 @@ If you want to use the tool only on the current file, use `$.` as a placeholder:
 'grepprg': 'ag --vimgrep $* $.'
 ```
 
-#### grepprgbuf
+### grepprgbuf
 
 In the case of -buffer, 'grepprgbuf' is used. If it doesn't exist, ` $* $.` will be appended to 'grepprg' instead.
 
 Same goes for -buffers, only that `$.` will be replaced by `$+`.
 
-#### grepformat
+### grepformat
 
 This is optional. If the output of 'grepprg' uses a format that is not already recognized by the default grepformat, define it yourself here. See `:h 'grepformat'`.
 
-###### escape
+### escape
 
 This is optional. All these characters will be escaped in the query.
