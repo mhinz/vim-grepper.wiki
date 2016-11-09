@@ -26,7 +26,7 @@ Binary flags can also be toggled off by prefixing them with "no", e.g. `-jump` a
 
 - **-grepprg**: Specify exactly what command is to be used. Read `:h grepper-add-tool`!
 
-All the convenience commands are defined like way:
+All the convenience commands are defined like this:
 
 ```vim
 command! -nargs=+ -complete=file GrepperGit Grepper -noprompt -tool git -query <args>
