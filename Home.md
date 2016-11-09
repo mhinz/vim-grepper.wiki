@@ -1,1 +1,2 @@
 - [Using the prompt](using-the-prompt)
+- [Using the operator](using-the-operator)
