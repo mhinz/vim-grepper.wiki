@@ -28,3 +28,17 @@ Start searching the word under the cursor:
 ```vim
 nnoremap <leader>* :Grepper -tool ag -cword -noprompt<cr>
 ```
+
+## Example commands
+
+Find all occurrences of TODO and FIXME:
+
+```vim
+command! Todo :Grepper -tool git -query '\(TODO\|FIXME\)'
+```
+
+If you want to provide other options as well, use `-grepprg` to specify the exact command:
+
+```vim
+command! Todo :Grepper -noprompt -tool git -grepprg git grep -nIi '\(TODO\|FIXME\)'
+```
