@@ -31,7 +31,7 @@ nnoremap <leader>* :Grepper -tool ag -cword -noprompt<cr>
 
 ## Example commands
 
-Find all occurrences of TODO and FIXME:
+Find all occurrences of TODO and FIXME. (`-query` searches right away, no `-noprompt` needed.)
 
 ```vim
 command! Todo :Grepper -tool git -query '\(TODO\|FIXME\)'
