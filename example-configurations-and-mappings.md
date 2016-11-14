@@ -37,7 +37,7 @@ Find all occurrences of TODO and FIXME. (`-query` searches right away, no `-nopr
 command! Todo :Grepper -tool git -query '\(TODO\|FIXME\)'
 ```
 
-If you want to provide other options as well, use `-grepprg` to specify the exact command:
+If you want to provide other options as well, use `-grepprg` to specify the exact command. Pro tip: test in your shell first and use the command 1:1 after `-grepprg`.
 
 ```vim
 command! Todo :Grepper -noprompt -tool git -grepprg git grep -nIi '\(TODO\|FIXME\)'
