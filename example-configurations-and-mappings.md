@@ -50,3 +50,12 @@ If you want to provide other options as well, use `-grepprg` to specify the exac
 ```vim
 command! Todo :Grepper -noprompt -tool git -grepprg git grep -nIi '\(TODO\|FIXME\)'
 ```
+
+If you find that hard to read, you can use multiple lines like this:
+
+```vim
+command! Todo :Grepper
+      \ -noprompt
+      \ -tool git
+      \ -grepprg git grep -nIi '\(TODO\|FIXME\)'
+```
