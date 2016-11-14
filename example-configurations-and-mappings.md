@@ -30,6 +30,13 @@ Start searching the word under the cursor:
 nnoremap <leader>* :Grepper -tool ag -cword -noprompt<cr>
 ```
 
+Different mappings for searching from the working directory and searching only those files opened in Vim:
+
+```vim
+:nnoremap <leader>g :Grepper -tool rg<cr>
+:nnoremap <leader>G :Grepper -tool rg -buffers<cr>
+```
+
 ## Example commands
 
 Find all occurrences of TODO and FIXME. (`-query` searches right away, no `-noprompt` needed.)
