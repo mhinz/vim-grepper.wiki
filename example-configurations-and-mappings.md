@@ -17,6 +17,12 @@ let g:grepper.quickfix = 0
 
 ## Example mappings
 
+Don't open the quickfix window and jump to the first match right away:
+
+```vim
+nnoremap <leader>g :Grepper -tool git -noopen -jump<cr>
+```
+
 Start searching the word under the cursor:
 
 ```vim
