@@ -1,3 +1,8 @@
+- [Basics](#basics)
+- [Advanced example](#advanced-example-vimgrep)
+
+## Basics
+
 If you don't like the default arguments to a grep tool or you want to add a
 new one, just add/replace the key to `g:grepper`:
 
@@ -58,3 +63,20 @@ This is optional. If the output of 'grepprg' uses a format that is not already r
 ### escape
 
 This is optional. All these characters will be escaped in the query.
+
+## Advanced example: vimgrep
+
+This is a bit of a hack, but you could even use an async `:vimgrep` like this:
+
+```vim
+let g:grepper = {
+      \ 'tools': ['git', 'ag', 'vimgrep'],
+      \ 'vimgrep': {
+      \   'grepprg':    "vim -es +'vimgrep /$*/ ** | cw | %p | qa'",
+      \   'grepprgbuf': "vim -es +'vimgrep /$*/ $. | cw | %p | qa'",
+      \   'grepformat': '%f|%l col %c|%m' }}
+```
+
+Depending on your vimrc, you might need to prepend `grepprg`/`grepprgbuf` with `set nonumber norelativenumber |` etc.
+
+Everything but the operator works with these settings.
