@@ -1,5 +1,5 @@
 - [Basics](#basics)
-- [Advanced example](#advanced-example-vimgrep)
+- [Advanced example: :vimgrep](#advanced-example-vimgrep)
 
 ## Basics
 
@@ -64,7 +64,7 @@ This is optional. If the output of 'grepprg' uses a format that is not already r
 
 This is optional. All these characters will be escaped in the query.
 
-## Advanced example: vimgrep
+## Advanced example: :vimgrep
 
 This is a bit of a hack, but you could even use an async `:vimgrep` like this:
 
