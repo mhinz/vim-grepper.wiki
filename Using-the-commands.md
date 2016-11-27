@@ -28,6 +28,10 @@ Binary flags can also be toggled off by prefixing them with "no", e.g. `-jump` a
 
   Use either quickfix or location list.
 
+- **-side**:
+
+  Put all the matches into a new window plus three lines of surrounding context. This implies `-noopen` and `-highlight`.
+
 - **-[no]prompt**:
 
   To prompt or not to prompt! Common uses are in a command together with -cword or -grepprg. Ignored when `-query` is given, too. _(-prompt is the default)_
