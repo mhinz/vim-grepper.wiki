@@ -2,7 +2,7 @@ The operator is not mapped by default. Set it like this:
 
 ```vim
 nmap gs  <plug>(GrepperOperator)
-nmap gs  <plug>(GrepperOperator)
+xmap gs  <plug>(GrepperOperator)
 ```
 
 This maps the operator for normal and visual mode.
